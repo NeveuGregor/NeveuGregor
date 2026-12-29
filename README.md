@@ -4,9 +4,13 @@
 
 [Français](./README.fr.md) · [Website](https://neveugregor.com/) · [LinkedIn](https://www.linkedin.com/in/gregor-neveu/) · [Email](mailto:contact.neveugregor@proton.me)
 
-I build software for libraries at **PMB Services** in France. I joined the team in 2019 after a career change. Since then, I’ve worked on everything from RFID readers to semantic search in PMB, an open source library management system.
+I’ve been a software developer at **PMB Services** in France since changing careers in 2019. I work on PMB, an open source system for libraries and documentation centers. The PHP codebase is over 20 years old, and we maintain three versions in parallel.
 
-I also contribute to our application security team. One part of that work is turning bugs we’ve fixed into Semgrep rules so we can catch similar mistakes during code review.
+**Document search.** In 2025, I helped bring semantic search to PMB. I worked on splitting large PDFs into smaller chunks for indexing and tailoring queries to the reader’s profile.
+
+**Application security.** I migrated PMB’s FranceConnect integration to version 2. As part of our cybersecurity team, I investigate vulnerability reports and turn issues we’ve encountered into Semgrep rules to catch similar mistakes during code review.
+
+**Developer tools.** I rewrote two internal tools in Rust to set up PMB instances and generate release notes from Redmine and CVS. I also build MCP servers and configure AI agents to review changes against project-specific constraints, including the mix of file encodings in our codebase.
 
 ## Tools I built for my own work
 

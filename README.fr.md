@@ -4,9 +4,13 @@
 
 [English](./README.md) · [Site personnel](https://neveugregor.com/fr/) · [LinkedIn](https://www.linkedin.com/in/gregor-neveu/) · [E-mail](mailto:contact.neveugregor@proton.me)
 
-Je développe des logiciels pour les bibliothèques chez **PMB Services**. J’ai rejoint l’équipe en 2019 après une reconversion. Depuis, j’ai travaillé sur des sujets aussi différents que les lecteurs RFID et la recherche sémantique dans PMB, notre logiciel libre de gestion de bibliothèques.
+Je suis développeur logiciel chez **PMB Services** depuis ma reconversion en 2019. Je travaille sur PMB, un logiciel libre de gestion de bibliothèques et de centres de documentation. Le code PHP a plus de vingt ans et nous maintenons trois versions en parallèle.
 
-Je participe aussi à la cellule cybersécurité. À partir de problèmes qu’on a déjà corrigés, j’écris des règles Semgrep pour repérer les mêmes erreurs en revue de code.
+**Recherche documentaire.** En 2025, j’ai participé à l’intégration de la recherche sémantique dans PMB. J’ai notamment travaillé sur le découpage des PDF volumineux pour l’indexation et sur la façon d’adapter les requêtes au profil du lecteur.
+
+**Sécurité applicative.** J’ai migré l’intégration de FranceConnect vers la version 2. Au sein de la cellule cybersécurité, j’analyse les signalements de vulnérabilités et j’écris des règles Semgrep à partir des cas rencontrés pour repérer les mêmes erreurs en revue de code.
+
+**Outils de développement.** J’ai réécrit en Rust deux outils internes pour créer des instances de PMB et générer les notes de version à partir de Redmine et de CVS. Je développe aussi des serveurs MCP et je configure des agents IA pour relire les modifications en tenant compte des contraintes du projet, notamment des différents encodages de fichiers.
 
 ## Les outils que j’ai développés pour mon travail
 
